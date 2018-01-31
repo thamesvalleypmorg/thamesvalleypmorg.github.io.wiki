@@ -7,7 +7,7 @@ Oliver Gorwits: MCE - painless parallel processing
 
 Chad Hanna is talking about synchronising a MySQL database on a shop web sit
 
-Roger Bell-West will give an introduction to the PDF::API2 distribution
+Roger Bell_West will give an introduction to the PDF::API2 distribution
 
 Oliver Gorwits is giving a whistle-stop tour of Netdisco's Custom Reports implementation.
 
